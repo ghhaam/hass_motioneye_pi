@@ -1,0 +1,44 @@
+{
+  "config": {
+    "title": "motionEye Pi",
+    "step": {
+      "user": {
+        "title": "motionEye Pi",
+        "description": "SSH-Zugang zum Raspberry Pi mit motionEye.",
+        "data": {
+          "host": "Host",
+          "port": "SSH-Port",
+          "username": "Benutzername",
+          "private_key_path": "Private-Key-Datei (Pfad in Home Assistant, z. B. /config/motioneye-ha-key)",
+          "password": "Passwort (leer lassen, um den Private Key zu nutzen)",
+          "shutdown_command": "Shutdown-Befehl",
+          "scan_interval": "Leseintervall (Sekunden)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "SSH-Zugang neu eingeben",
+        "description": "Der Pi hat die gespeicherte SSH-Anmeldung abgelehnt. Bitte Private-Key-Pfad oder Passwort eingeben.",
+        "data": {
+          "private_key_path": "Private-Key-Datei",
+          "password": "Passwort"
+        }
+      },
+      "init": {
+        "title": "motionEye Pi — Optionen",
+        "data": {
+          "scan_interval": "Leseintervall (Sekunden)",
+          "shutdown_command": "Shutdown-Befehl"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Der Pi ist nicht erreichbar.",
+      "invalid_auth": "Der Pi hat die SSH-Anmeldung abgelehnt.",
+      "auth_missing": "Private-Key-Pfad oder Passwort eingeben."
+    },
+    "abort": {
+      "already_configured": "Dieser Pi ist bereits eingerichtet.",
+      "reauth_successful": "Der gespeicherte SSH-Zugang wurde aktualisiert."
+    }
+  }
+}

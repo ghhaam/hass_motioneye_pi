@@ -1,0 +1,8 @@
+# Private Keys — niemals einchecken.
+motioneye-ha-key
+*.key
+id_*
+
+# Python-Restbestände.
+__pycache__/
+*.pyc

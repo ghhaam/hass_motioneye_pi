@@ -1,0 +1,44 @@
+{
+  "config": {
+    "title": "motionEye Pi",
+    "step": {
+      "user": {
+        "title": "motionEye Pi",
+        "description": "SSH access to the Raspberry Pi running motionEye.",
+        "data": {
+          "host": "Host",
+          "port": "SSH port",
+          "username": "Username",
+          "private_key_path": "Private key file (path in Home Assistant, e.g. /config/motioneye-ha-key)",
+          "password": "Password (leave empty to use the private key)",
+          "shutdown_command": "Shutdown command",
+          "scan_interval": "Update interval (seconds)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-enter the SSH access",
+        "description": "The Pi rejected the stored SSH login. Please enter a private key path or a password.",
+        "data": {
+          "private_key_path": "Private key file",
+          "password": "Password"
+        }
+      },
+      "init": {
+        "title": "motionEye Pi options",
+        "data": {
+          "scan_interval": "Update interval (seconds)",
+          "shutdown_command": "Shutdown command"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "The Pi could not be reached.",
+      "invalid_auth": "The Pi rejected the SSH login.",
+      "auth_missing": "Enter a private key file path or a password."
+    },
+    "abort": {
+      "already_configured": "This Pi is already configured.",
+      "reauth_successful": "The stored SSH access has been updated."
+    }
+  }
+}
